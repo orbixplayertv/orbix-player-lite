@@ -1,0 +1,37 @@
+{
+  "ads": {
+    "enabled": true,
+    "skipAfter": 5,
+    "intervals": [
+      30,
+      27,
+      25,
+      24,
+      20,
+      15
+    ],
+    "items": [
+      {
+        "type": "image",
+        "src": "https://orbixplayertv.github.io/orbix-player-lite/reklam1.jpg",
+        "link": "https://www.nesine.com",
+        "text": "",
+        "age18": true
+      }
+    ]
+  },
+  "update": {
+    "version": "1.1.0",
+    "apkUrl": "https://orbixplayertv.github.io/orbix-player-lite/OrbixPlayerLite.apk",
+    "notes": "İlk sürüm",
+    "force": false
+  },
+  "notice": {
+    "id": "hosgeldin1",
+    "title": "Orbix Player Lite'a hoş geldin! 🎉",
+    "text": "Pro'ya geç, reklamsız izle.",
+    "link": "",
+    "button": "Detaylar",
+    "popup": false
+  }
+}
